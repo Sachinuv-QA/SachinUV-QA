@@ -44,6 +44,6 @@ GitHub: https://github.com/yourusername
 ---
 
 ⭐ Thanks for visiting my profile!
-# Welcome to my profile 👋
+
 
 
